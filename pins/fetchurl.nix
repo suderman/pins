@@ -6,22 +6,4 @@
     upstream = "https://github.com/daijro/camoufox/releases";
     updatePolicy = "Report only, including beta releases. Verify compatibility with the Camofox server before updating.";
   };
-
-  citron = {
-    pname = "citron-appimage";
-    version = "nightly-7dc47bab8";
-    url = "https://github.com/citron-neo/CI/releases/download/nightly-linux/citron_nightly-7dc47bab8-linux-x86_64_v3.AppImage";
-    sha256 = "sha256-5X9wsupgv2U8TciXfkcWKAas/porfjJR6IkFhRj48bY=";
-    upstream = "https://github.com/citron-neo/CI/releases";
-    description = "Citron Nintendo Switch emulator AppImage";
-  };
-
-  eden = {
-    pname = "eden-appimage";
-    version = "0.2.1";
-    url = "https://git.eden-emu.dev/eden-emu/eden/releases/download/v0.2.1/Eden-Linux-v0.2.1-amd64-gcc-standard.AppImage";
-    sha256 = "sha256-L65lg5fa8TwRgIKj62XWGmUZlnteIuZmd1a67PYADFo=";
-    upstream = "https://git.eden-emu.dev/eden-emu/eden/releases";
-    description = "Eden Nintendo Switch emulator AppImage";
-  };
 }

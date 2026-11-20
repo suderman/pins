@@ -104,27 +104,6 @@ ENTRIES: tuple[Entry, ...] = (
         validate=("nix eval .#default.fetchurl.camoufox.url",),
     ),
     Entry(
-        name="citron",
-        group="fetchurl",
-        pin_name="citron",
-        value_field="version",
-        kind="fetchurl-release",
-        policy="auto",
-        checker="citron-nightly",
-        validate=("nix eval .#default.fetchurl.citron.url",),
-    ),
-    Entry(
-        name="eden",
-        group="fetchurl",
-        pin_name="eden",
-        value_field="version",
-        kind="fetchurl-release",
-        policy="review",
-        checker="unsupported",
-        validate=("nix eval .#default.fetchurl.eden.url",),
-        params={"reason": "RC-versus-stable policy requires human or agent review."},
-    ),
-    Entry(
         name="honcho",
         group="github",
         pin_name="honcho",
@@ -618,8 +597,6 @@ def find_candidate(entry: Entry, current: str, current_pin: dict[str, Any]) -> C
         return dockerhub_semver_candidate(entry, current)
     if checker == "camoufox-release":
         return camoufox_release_candidate()
-    if checker == "citron-nightly":
-        return citron_nightly_candidate()
     if checker == "amo-addon":
         return amo_addon_candidate(entry, current_pin)
     if checker == "npm-latest":
@@ -928,23 +905,6 @@ def camoufox_release_candidate() -> Candidate:
         source=url,
         reason=f"latest Linux x86_64 engine is {version}; server compatibility must be tested",
     )
-
-
-def citron_nightly_candidate() -> Candidate:
-    release = http_json("https://api.github.com/repos/citron-neo/CI/releases/tags/nightly-linux")
-    assets = release.get("assets", [])
-    matches = []
-    pattern = re.compile(r"^citron_(nightly-[^-]+)-linux-x86_64_v3\.AppImage$")
-    for asset in assets:
-        name = str(asset.get("name", ""))
-        match = pattern.match(name)
-        if not match:
-            continue
-        matches.append((asset.get("updated_at") or "", match.group(1), asset["browser_download_url"]))
-    if not matches:
-        return Candidate(value=None, reason="no citron nightly x86_64_v3 AppImage asset found")
-    _updated_at, version, url = max(matches, key=lambda item: item[0])
-    return Candidate(value=version, fields={"url": url}, source=release.get("html_url"), reason=f"latest nightly-linux x86_64_v3 asset is {version}")
 
 
 def amo_addon_candidate(entry: Entry, current_pin: dict[str, Any]) -> Candidate:

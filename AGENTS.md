@@ -16,7 +16,7 @@ normal `flake.lock` input.
 Examples include:
 
 - `pins/containers.nix` image tags
-- `pins/fetchurl.nix` AppImage URLs and hashes
+- `pins/fetchurl.nix` release archive URLs and hashes
 - `pins/github.nix` `fetchFromGitHub` revisions and hashes
 - `pins/firefox.nix` XPI URLs and hashes
 - `pins/chromium.nix` CRX release URLs
@@ -129,28 +129,6 @@ policy, hash refresh behavior, and validation without repeating current versions
 - hash rule: refresh the server source hash and `npmDepsHash` from the tagged upstream lockfile; refresh the engine archive `sha256`. Keep server `version` and `rev` aligned. Do not regenerate its dependency lockfile independently.
 - validate: `python3 tools/test-camofox-pins.py`; `nix eval .#default.github.camofox-browser.rev`; `nix eval .#default.fetchurl.camoufox.url`; build the consuming NixOS `checks.x86_64-linux.camofox-browser` against the candidate pins. Pin-flake evaluation alone does not verify browser compatibility.
 - reason: the server installer fetched a newer engine whose fingerprint schema rejected fields emitted by its JS client. Disable runtime browser downloads in the consuming package.
-
-## AppImages
-
-### citron
-
-- kind: `fetchurl-release`
-- pins: `pins/fetchurl.nix`, `citron`
-- consumer: package wrapper lives in the consuming NixOS flake
-- upstream: https://github.com/citron-neo/CI/releases
-- update rule: use the latest acceptable Linux AppImage from the `nightly-linux` release; preserve the existing `_v3` CPU baseline unless intentionally changed
-- hash rule: after changing `url`, refresh `sha256` for the downloaded AppImage
-- validate: `nix eval .#default.fetchurl.citron.url`
-
-### eden
-
-- kind: `fetchurl-release`
-- pins: `pins/fetchurl.nix`, `eden`
-- consumer: package wrapper lives in the consuming NixOS flake
-- upstream: https://git.eden-emu.dev/eden-emu/eden/releases
-- update rule: use the latest acceptable Linux AppImage release; be explicit before changing RC-versus-stable policy
-- hash rule: after changing `url`, refresh `sha256` for the downloaded AppImage
-- validate: `nix eval .#default.fetchurl.eden.url`
 
 ## GitHub Sources
 
