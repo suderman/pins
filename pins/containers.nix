@@ -26,14 +26,14 @@
   };
 
   home-assistant = rec {
-    version = "2026.11.1";
+    version = "2026.11.2";
     ref = version;
     image = "ghcr.io/home-assistant/home-assistant:${ref}";
     upstream = "https://github.com/home-assistant/core/pkgs/container/home-assistant/versions?filters%5Bversion_type%5D=tagged";
   };
 
   immich = rec {
-    version = "3.4.1";
+    version = "3.4.2";
     ref = version;
     serverImage = "ghcr.io/immich-app/immich-server:v${ref}";
     machineLearningImage = "ghcr.io/immich-app/immich-machine-learning:v${ref}";
@@ -81,7 +81,7 @@
   };
 
   zwave-js-ui = rec {
-    version = "11.26.2";
+    version = "11.27.0";
     ref = version;
     image = "ghcr.io/zwave-js/zwave-js-ui:${ref}";
     upstream = "https://github.com/zwave-js/zwave-js-ui/pkgs/container/zwave-js-ui/versions?filters%5Bversion_type%5D=tagged";
