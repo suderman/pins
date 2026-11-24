@@ -13,8 +13,8 @@
   honcho = {
     owner = "plastic-labs";
     repo = "honcho";
-    rev = "v3.6.1";
-    hash = "sha256-prbjOEN5jWUEzjPHxjs4ELtaMGU1BRk3h4dII1GQqf4=";
+    rev = "v3.6.2";
+    hash = "sha256-jKv5WLb4AXiLqE7GHbWFaR5L9+z9PBjQV4qKnsZs88k=";
     upstream = "https://github.com/plastic-labs/honcho/releases";
     updatePolicy = "Track tagged releases, not branch heads.";
   };
@@ -38,9 +38,9 @@
     workerIoImage = "ghcr.io/valtora/nojoin-worker-io@sha256:9272e47f523909dd5e0af8b18da2e2e15e88d4ecf1742ba86434707900e9fd52";
     frontendImage = "ghcr.io/valtora/nojoin-frontend@sha256:98740b73a901ad09ed13d133cb33565f41434ff6ddecf7db2e5f67a081e77e87";
     postgresImage = "pgvector/pgvector:pg18-trixie@sha256:ab49524d18df7200b74ac9a475e1db6297fc1eb57da4c214c63d10ecc4b754fa";
-    redisImage = "redis:alpine@sha256:7958cfbb9d152f87dadfbc89f1b0b15938f0b81ff8982feb327476f4911935c3";
+    redisImage = "redis:alpine@sha256:61d65002475565ac459faee56be20007561fe3cb6209a09cf967d25d3f3499cb";
     socketProxyImage = "tecnativa/docker-socket-proxy@sha256:be1ac64f33bd82043beb504822a17ba6b71668ea1ad7cf51a9a01d27bb7ab047";
-    nginxImage = "nginx:alpine@sha256:fb4658584bd9a916ffb6f6e365f97c25cfdb2923801f551ea08356e695f14ff7";
+    nginxImage = "nginx:alpine@sha256:b50897d5c7b1aa08067c3d90c5e8b3e47ec4e3c91c91446f67820228f7b41e34";
     upstream = "https://github.com/Valtora/Nojoin/releases";
     updatePolicy = "Review release notes and update the source plus all image digests together.";
   };
