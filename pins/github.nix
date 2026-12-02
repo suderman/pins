@@ -13,8 +13,8 @@
   honcho = {
     owner = "plastic-labs";
     repo = "honcho";
-    rev = "v3.6.2";
-    hash = "sha256-jKv5WLb4AXiLqE7GHbWFaR5L9+z9PBjQV4qKnsZs88k=";
+    rev = "v3.7.0";
+    hash = "sha256-TNdiH0WCIUXj6k21Ao/vePtxJ4O30XR+m9EN8XsmuSI=";
     upstream = "https://github.com/plastic-labs/honcho/releases";
     updatePolicy = "Track tagged releases, not branch heads.";
   };
