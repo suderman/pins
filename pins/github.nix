@@ -37,8 +37,8 @@
     workerImage = "ghcr.io/valtora/nojoin-worker@sha256:43a49fe3803815c087956b927f0030c70f81fbb3687abfeba00aff5123462575";
     workerIoImage = "ghcr.io/valtora/nojoin-worker-io@sha256:9272e47f523909dd5e0af8b18da2e2e15e88d4ecf1742ba86434707900e9fd52";
     frontendImage = "ghcr.io/valtora/nojoin-frontend@sha256:98740b73a901ad09ed13d133cb33565f41434ff6ddecf7db2e5f67a081e77e87";
-    postgresImage = "pgvector/pgvector:pg18-trixie@sha256:ab49524d18df7200b74ac9a475e1db6297fc1eb57da4c214c63d10ecc4b754fa";
-    redisImage = "redis:alpine@sha256:87c61606a75b9881ae72965b6c1e3a6d676294877cad108035812c34b06b7434";
+    postgresImage = "pgvector/pgvector:pg18-trixie@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d";
+    redisImage = "redis:alpine@sha256:2bde1a2433be5f310d1be735ac9024348caee9e03de84e20f17bc324d8c04177";
     socketProxyImage = "tecnativa/docker-socket-proxy@sha256:2f1c79c16e1fb537eefaa200fb0a849a2c0356b73222f94cde252fa9de8dcfc4";
     nginxImage = "nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae";
     upstream = "https://github.com/Valtora/Nojoin/releases";
