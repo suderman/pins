@@ -669,7 +669,6 @@ def nojoin_image_fields(owner: str, repo: str, tag: str, release_body: str) -> d
     supporting = {
         "postgresImage": "db",
         "redisImage": "redis",
-        "socketProxyImage": "socket-proxy",
         "nginxImage": "nginx",
     }
     for field, service in supporting.items():

@@ -31,16 +31,15 @@
   nojoin = {
     owner = "Valtora";
     repo = "Nojoin";
-    rev = "v3.1.0";
-    hash = "sha256-shi0rBJbVkaaR8/lErQi1A7UL7ufKfl24dC0WmQP5qw=";
-    apiImage = "ghcr.io/valtora/nojoin-api@sha256:596e39764e7edd1a6151159c51ecab1dd01a54edf45deeadab8cb682b31e7661";
-    workerImage = "ghcr.io/valtora/nojoin-worker@sha256:43a49fe3803815c087956b927f0030c70f81fbb3687abfeba00aff5123462575";
-    workerIoImage = "ghcr.io/valtora/nojoin-worker-io@sha256:9272e47f523909dd5e0af8b18da2e2e15e88d4ecf1742ba86434707900e9fd52";
-    frontendImage = "ghcr.io/valtora/nojoin-frontend@sha256:98740b73a901ad09ed13d133cb33565f41434ff6ddecf7db2e5f67a081e77e87";
+    rev = "v4.0.1";
+    hash = "sha256-D5yGVic6CipSMVrHoBBaJSae4kFFX2salr5UN3V7OKo=";
+    apiImage = "ghcr.io/valtora/nojoin-api@sha256:2ee76116b1d757a7ace6e806a74d55c2600bd4f584f334311d1a15e453a6b763";
+    workerImage = "ghcr.io/valtora/nojoin-worker@sha256:571e3bc82d6035f555b15bf81088eb08e64b37938e800b62e7245bee119f344f";
+    workerIoImage = "ghcr.io/valtora/nojoin-worker-io@sha256:69c68426e0f2aab7bb92f92f44c5abf80d12e5b135cb988e4b5382eec6314998";
+    frontendImage = "ghcr.io/valtora/nojoin-frontend@sha256:c3b91f74069fd285d5b43cc554cd080ddabfe22300556993ec8d789844ea6145";
     postgresImage = "pgvector/pgvector:pg18-trixie@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d";
-    redisImage = "redis:alpine@sha256:2bde1a2433be5f310d1be735ac9024348caee9e03de84e20f17bc324d8c04177";
-    socketProxyImage = "tecnativa/docker-socket-proxy@sha256:2f1c79c16e1fb537eefaa200fb0a849a2c0356b73222f94cde252fa9de8dcfc4";
-    nginxImage = "nginx:alpine@sha256:15306c4d74667b1bc983f3683fd35331b2eceb1325c860df6905b568b3a0ebbb";
+    redisImage = "redis:alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2";
+    nginxImage = "nginx:1.31.10-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae";
     upstream = "https://github.com/Valtora/Nojoin/releases";
     updatePolicy = "Review release notes and update the source plus all image digests together.";
   };
