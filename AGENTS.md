@@ -297,15 +297,6 @@ Ignore floating tags such as `latest` unless the entry explicitly tracks one.
 - hash rule: no source hash; update tag metadata only unless digest pinning is introduced later
 - validate: `nix eval .#default.containers.whoami.image`
 
-### whoogle-search
-
-- kind: `container-tag`
-- pins: `pins/containers.nix`, `whoogle-search`
-- upstream: https://github.com/benbusby/whoogle-search/releases
-- update rule: use the newest tagged release compatible with the consuming service module
-- hash rule: no source hash; update tag metadata only unless digest pinning is introduced later
-- validate: `nix eval .#default.containers.whoogle-search.image`
-
 ### zwave-js-ui
 
 - kind: `container-tag`

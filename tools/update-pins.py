@@ -291,17 +291,6 @@ ENTRIES: tuple[Entry, ...] = (
         },
     ),
     Entry(
-        name="whoogle-search",
-        group="containers",
-        pin_name="whoogle-search",
-        value_field="version",
-        kind="container-tag",
-        policy="auto",
-        checker="github-release",
-        validate=("nix eval .#default.containers.whoogle-search.image",),
-        params={"owner": "benbusby", "repo": "whoogle-search", "strip_v": True},
-    ),
-    Entry(
         name="zwave-js-ui",
         group="containers",
         pin_name="zwave-js-ui",

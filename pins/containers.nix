@@ -73,13 +73,6 @@
     updatePolicy = "Use the newest full semver tag; avoid latest and arch-specific tags.";
   };
 
-  whoogle-search = rec {
-    version = "1.2.5";
-    ref = version;
-    image = "benbusby/whoogle-search:${ref}";
-    upstream = "https://github.com/benbusby/whoogle-search/releases";
-  };
-
   zwave-js-ui = rec {
     version = "11.28.0";
     ref = version;
