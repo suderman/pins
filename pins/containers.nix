@@ -17,7 +17,7 @@
   comfyui = rec {
     repository = "ghcr.io/utensils/comfyui-nix";
     tag = "latest-cuda";
-    digest = "sha256:c8bf5418f14c552f81d5a12a07d85ba6f17aaf4ee77008f9122c5f64e15a9b3c";
+    digest = "sha256:1d7546abffa0cb7424dd0cd3374d2c159fc3f5f96265ab79c0c1efa50aca93dc";
     image = "${repository}@${digest}";
     upstream = "https://github.com/utensils/comfyui-nix/pkgs/container/comfyui-nix";
     # Temporary upstream SAM editor fix until the image includes it.
@@ -26,7 +26,7 @@
   };
 
   home-assistant = rec {
-    version = "2026.12.1";
+    version = "2026.12.2";
     ref = version;
     image = "ghcr.io/home-assistant/home-assistant:${ref}";
     upstream = "https://github.com/home-assistant/core/pkgs/container/home-assistant/versions?filters%5Bversion_type%5D=tagged";
@@ -81,7 +81,7 @@
   };
 
   zwave-js-ui = rec {
-    version = "11.27.3";
+    version = "11.28.0";
     ref = version;
     image = "ghcr.io/zwave-js/zwave-js-ui:${ref}";
     upstream = "https://github.com/zwave-js/zwave-js-ui/pkgs/container/zwave-js-ui/versions?filters%5Bversion_type%5D=tagged";
