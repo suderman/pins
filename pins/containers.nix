@@ -17,7 +17,7 @@
   comfyui = rec {
     repository = "ghcr.io/utensils/comfyui-nix";
     tag = "latest-cuda";
-    digest = "sha256:e518fcae0b5d029882437faaa18cf38abe9e05ab1bf135ca3a6c45d3513a6cc5";
+    digest = "sha256:3d0757f0239b7c5b1f8be21d59e8faca91b63d793270e942a0370e8da37d82ef";
     image = "${repository}@${digest}";
     upstream = "https://github.com/utensils/comfyui-nix/pkgs/container/comfyui-nix";
     # Temporary upstream SAM editor fix until the image includes it.
@@ -33,7 +33,7 @@
   };
 
   immich = rec {
-    version = "3.4.2";
+    version = "3.4.3";
     ref = version;
     serverImage = "ghcr.io/immich-app/immich-server:v${ref}";
     machineLearningImage = "ghcr.io/immich-app/immich-machine-learning:v${ref}";

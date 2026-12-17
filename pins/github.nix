@@ -31,12 +31,12 @@
   nojoin = {
     owner = "Valtora";
     repo = "Nojoin";
-    rev = "v4.0.1";
-    hash = "sha256-D5yGVic6CipSMVrHoBBaJSae4kFFX2salr5UN3V7OKo=";
-    apiImage = "ghcr.io/valtora/nojoin-api@sha256:2ee76116b1d757a7ace6e806a74d55c2600bd4f584f334311d1a15e453a6b763";
-    workerImage = "ghcr.io/valtora/nojoin-worker@sha256:571e3bc82d6035f555b15bf81088eb08e64b37938e800b62e7245bee119f344f";
-    workerIoImage = "ghcr.io/valtora/nojoin-worker-io@sha256:69c68426e0f2aab7bb92f92f44c5abf80d12e5b135cb988e4b5382eec6314998";
-    frontendImage = "ghcr.io/valtora/nojoin-frontend@sha256:c3b91f74069fd285d5b43cc554cd080ddabfe22300556993ec8d789844ea6145";
+    rev = "v4.1.0";
+    hash = "sha256-zr1V1FqL07rXbe8gwwqJdxo/dCyLk16waHnPpYMcbmw=";
+    apiImage = "ghcr.io/valtora/nojoin-api@sha256:0b0a2dc4e1d86e80fc1eca1a437b9a620c90131ed4d33450873bc812fbb7ef74";
+    workerImage = "ghcr.io/valtora/nojoin-worker@sha256:8f2690384cf86de8c317f0b5065f52c7e06d91a48aafbc09beb01f6f452d1caa";
+    workerIoImage = "ghcr.io/valtora/nojoin-worker-io@sha256:3431d193a956a5f6eb4096f52d1d1d6ea57a681a10f003d80cdc75a7fb6dfa54";
+    frontendImage = "ghcr.io/valtora/nojoin-frontend@sha256:d325f245ff5bf974452cd6831591229e4ca6de33dcfe182010cb80bcacd8b30d";
     postgresImage = "pgvector/pgvector:pg18-trixie@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d";
     redisImage = "redis:alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2";
     nginxImage = "nginx:1.31.10-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae";
