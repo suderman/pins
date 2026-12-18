@@ -10,15 +10,6 @@
     updatePolicy = "Report only. Test the server lockfile and Camoufox engine together before updating.";
   };
 
-  honcho = {
-    owner = "plastic-labs";
-    repo = "honcho";
-    rev = "v3.8.0";
-    hash = "sha256-WO9eCUTVzS3DDS2gS0z52+wnwWg1tzxkC6RqVjp3+OA=";
-    upstream = "https://github.com/plastic-labs/honcho/releases";
-    updatePolicy = "Track tagged releases, not branch heads.";
-  };
-
   mpd-url = {
     owner = "suderman";
     repo = "mpd-url";

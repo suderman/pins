@@ -76,7 +76,6 @@ an explicit instruction or an update-policy change.
 ```sh
 nix flake check
 nix eval .#default.github.mpd-url.rev
-nix eval .#default.github.honcho.rev
 nix eval .#default.npm.hrvst-cli.version
 nix eval .#default.containers.home-assistant.image
 nix eval .#default.containers.whoami.image
@@ -131,16 +130,6 @@ policy, hash refresh behavior, and validation without repeating current versions
 - reason: the server installer fetched a newer engine whose fingerprint schema rejected fields emitted by its JS client. Disable runtime browser downloads in the consuming package.
 
 ## GitHub Sources
-
-### honcho
-
-- kind: `fetch-github-rev`
-- pins: `pins/github.nix`, `honcho`
-- consumer: package wrapper lives in the consuming NixOS flake
-- upstream: https://github.com/plastic-labs/honcho/releases
-- update rule: use the newest tagged release, not branch head
-- hash rule: after changing `rev`, refresh `hash` for the fetched source
-- validate: `nix eval .#default.github.honcho.rev`
 
 ### mpd-url
 

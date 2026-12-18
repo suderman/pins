@@ -104,17 +104,6 @@ ENTRIES: tuple[Entry, ...] = (
         validate=("nix eval .#default.fetchurl.camoufox.url",),
     ),
     Entry(
-        name="honcho",
-        group="github",
-        pin_name="honcho",
-        value_field="rev",
-        kind="fetch-github-rev",
-        policy="auto",
-        checker="github-release",
-        validate=("nix eval .#default.github.honcho.rev",),
-        params={"owner": "plastic-labs", "repo": "honcho", "strip_v": False},
-    ),
-    Entry(
         name="mpd-url",
         group="github",
         pin_name="mpd-url",
