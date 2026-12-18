@@ -257,7 +257,7 @@ Ignore floating tags such as `latest` unless the entry explicitly tracks one.
 - kind: `manual-version`
 - pins: `pins/containers.nix`, `immich`
 - upstream: https://github.com/immich-app/immich/releases
-- update rule: use the newest stable tagged release unless prerelease tracking is explicitly requested
+- update rule: use the newest stable release within the current major version. A new major migrates the database irreversibly, so never apply one in scheduled updates; it needs the owner's explicit request
 - hash rule: no source hash; keep server, machine-learning, and CUDA image refs aligned
 - validate: `nix eval .#default.containers.immich.serverImage`
 

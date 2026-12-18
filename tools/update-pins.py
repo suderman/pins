@@ -233,7 +233,7 @@ ENTRIES: tuple[Entry, ...] = (
         policy="auto",
         checker="github-release",
         validate=("nix eval .#default.containers.immich.serverImage",),
-        params={"owner": "immich-app", "repo": "immich", "strip_v": True},
+        params={"owner": "immich-app", "repo": "immich", "strip_v": True, "same_major": True},
     ),
     Entry(
         name="rsshub",
@@ -610,10 +610,18 @@ def github_release_candidate(entry: Entry, current: str) -> Candidate:
         candidates.append((key, value, tag))
     if not candidates:
         candidates = github_tag_candidates(owner, repo, strip_v=strip_v)
+    held = ""
+    if entry.params.get("same_major"):
+        # A new major waits for a deliberate bump; keep updating within the current one.
+        major = numeric_version_key(current)[:1]
+        newest = max(candidates, key=lambda item: item[0], default=None)
+        candidates = [item for item in candidates if item[0][:1] == major]
+        if newest and newest[0][:1] > major:
+            held = f"; new major {newest[2]} needs manual approval"
     if not candidates:
-        return Candidate(value=None, reason=f"no stable numeric GitHub releases or tags found for {owner}/{repo}")
+        return Candidate(value=None, reason=f"no stable numeric GitHub releases or tags found for {owner}/{repo}{held}")
     _key, value, tag = max(candidates, key=lambda item: item[0])
-    reason = "current pin matches latest stable GitHub release" if value == current else f"latest stable GitHub release is {tag}"
+    reason = ("current pin matches latest stable GitHub release" if value == current else f"latest stable GitHub release is {tag}") + held
     return Candidate(value=value, source=f"https://github.com/{owner}/{repo}/releases", reason=reason)
 
 
