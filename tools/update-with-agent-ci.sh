@@ -6,4 +6,4 @@ prompt_file="$repo/tools/update-agent-ci-prompt.md"
 
 cd "$repo"
 
-exec pi --model minimax/MiniMax-M3:high -p "$(<"$prompt_file")"
+exec pi --model minimax/MiniMax-M4:high -p "$(<"$prompt_file")"
