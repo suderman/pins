@@ -33,7 +33,7 @@
   };
 
   immich = rec {
-    version = "4.0.0";
+    version = "4.0.1";
     ref = version;
     serverImage = "ghcr.io/immich-app/immich-server:v${ref}";
     machineLearningImage = "ghcr.io/immich-app/immich-machine-learning:v${ref}";
