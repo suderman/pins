@@ -225,6 +225,17 @@ ENTRIES: tuple[Entry, ...] = (
         params={"owner": "immich-app", "repo": "immich", "strip_v": True, "same_major": True},
     ),
     Entry(
+        name="mirli",
+        group="containers",
+        pin_name="mirli",
+        value_field="version",
+        kind="container-tag",
+        policy="review",
+        checker="github-release",
+        validate=("nix eval .#default.containers.mirli.image",),
+        params={"owner": "mirli-ai", "repo": "soundbox", "strip_v": True},
+    ),
+    Entry(
         name="rsshub",
         group="containers",
         pin_name="rsshub",

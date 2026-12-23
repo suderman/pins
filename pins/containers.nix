@@ -41,6 +41,14 @@
     upstream = "https://github.com/immich-app/immich/releases";
   };
 
+  mirli = rec {
+    version = "0.10.0";
+    ref = version;
+    image = "ghcr.io/mirli-ai/soundbox:v${ref}-cuda";
+    upstream = "https://github.com/mirli-ai/soundbox/releases";
+    updatePolicy = "Keep the CUDA flavor; review release notes before updating while the project is young.";
+  };
+
   rsshub = rec {
     tag = "chromium-bundled";
     ref = tag;

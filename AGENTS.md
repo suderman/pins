@@ -250,6 +250,16 @@ Ignore floating tags such as `latest` unless the entry explicitly tracks one.
 - hash rule: no source hash; keep server, machine-learning, and CUDA image refs aligned
 - validate: `nix eval .#default.containers.immich.serverImage`
 
+### mirli
+
+- kind: `container-tag`
+- pins: `pins/containers.nix`, `mirli`
+- consumer: `/etc/nixos/modules/nixos/default/options/mirli.nix`
+- upstream: https://github.com/mirli-ai/soundbox/releases
+- update rule: review the newest stable release and its changelog; keep the versioned `-cuda` flavor and ignore the floating `cuda` and `latest` tags
+- hash rule: no source hash; update tag metadata only unless digest pinning is introduced later
+- validate: `nix eval .#default.containers.mirli.image`
+
 ### rsshub
 
 - kind: `container-tag`
