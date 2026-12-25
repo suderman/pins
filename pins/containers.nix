@@ -17,7 +17,7 @@
   comfyui = rec {
     repository = "ghcr.io/utensils/comfyui-nix";
     tag = "latest-cuda";
-    digest = "sha256:3d0757f0239b7c5b1f8be21d59e8faca91b63d793270e942a0370e8da37d82ef";
+    digest = "sha256:0b3764ae0c6686b4b91fee5859d41f626d9143c7536b288b9516b96f7d7564f1";
     image = "${repository}@${digest}";
     upstream = "https://github.com/utensils/comfyui-nix/pkgs/container/comfyui-nix";
     # Temporary upstream SAM editor fix until the image includes it.
