@@ -26,7 +26,7 @@
   };
 
   home-assistant = rec {
-    version = "2026.12.3";
+    version = "2026.12.4";
     ref = version;
     image = "ghcr.io/home-assistant/home-assistant:${ref}";
     upstream = "https://github.com/home-assistant/core/pkgs/container/home-assistant/versions?filters%5Bversion_type%5D=tagged";
@@ -42,7 +42,7 @@
   };
 
   mirli = rec {
-    version = "0.10.0";
+    version = "0.11.1";
     ref = version;
     image = "ghcr.io/mirli-ai/soundbox:v${ref}-cuda";
     upstream = "https://github.com/mirli-ai/soundbox/releases";
@@ -82,7 +82,7 @@
   };
 
   zwave-js-ui = rec {
-    version = "11.28.1";
+    version = "11.29.0";
     ref = version;
     image = "ghcr.io/zwave-js/zwave-js-ui:${ref}";
     upstream = "https://github.com/zwave-js/zwave-js-ui/pkgs/container/zwave-js-ui/versions?filters%5Bversion_type%5D=tagged";
